@@ -1,1 +1,1 @@
-- [Laravelで`Target class [〇〇Controller] does not exist.`と言われたときに検討してみたい原因](https://qiita.com/norichintnk/items/34a04cd17bfe4014313a)
+- [Laravelで"Target class XXController does not exist."と言われたときに検討してみたい原因](https://qiita.com/norichintnk/items/34a04cd17bfe4014313a)
